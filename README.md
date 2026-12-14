@@ -73,3 +73,12 @@ The `binary_tree_inorder` function traverses a binary tree in in-order.
 - Visits the current node.
 - Traverses the right subtree.
 - Does nothing if the tree or function pointer is NULL.
+
+## Task 8: Post-order Traversal
+
+The `binary_tree_postorder` function traverses a binary tree in post-order.
+
+- Traverses the left subtree first.
+- Traverses the right subtree second.
+- Visits the current node last.
+- Does nothing if the tree or function pointer is NULL.
