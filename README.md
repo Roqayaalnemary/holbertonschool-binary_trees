@@ -88,3 +88,9 @@ The `binary_tree_postorder` function traverses a binary tree in post-order.
 The binary_tree_height function measures the height of a binary tree.
 - Returns 0 if the node is NULL or a leaf.
 - Otherwise, returns one plus the maximum height of its subtrees.
+
+## Task 10: Depth
+
+The binary_tree_depth function measures the depth of a node.
+- Returns 0 if the node is NULL.
+- Counts the number of edges from the root to the given node.
