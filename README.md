@@ -48,3 +48,10 @@ The `binary_tree_is_leaf` function checks whether a node is a leaf.
 
 - Returns `1` if the node has no left or right child.
 - Returns `0` if the node is NULL or has at least one child.
+
+## Task 5: Is Root
+
+The `binary_tree_is_root` function checks whether a node is a root.
+
+- Returns `1` if the node has no parent (`parent == NULL`).
+- Returns `0` if the node is NULL or has a parent.
