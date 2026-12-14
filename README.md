@@ -27,3 +27,10 @@ The `binary_tree_insert_left` function inserts a new node as the left child of a
 - If a left child already exists, it becomes the left child of the new node.
 - The old child's parent pointer is updated.
 - Returns the new node, or `NULL` on failure or if the parent is `NULL`.
+## Task 2: Insert Right
+
+The `binary_tree_insert_right` function inserts a new node as the right child of a parent node.
+
+- If a right child already exists, it becomes the right child of the new node.
+- The old child's parent pointer is updated.
+- Returns the new node, or `NULL` on failure or if the parent is `NULL`.
