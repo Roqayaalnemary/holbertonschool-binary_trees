@@ -20,4 +20,10 @@ Returns a pointer to the new node, or `NULL` if memory allocation fails.
 ```bash
 gcc -Wall -Wextra -Werror -pedantic -std=gnu89
 ```
+## Task 1: Insert Left
 
+The `binary_tree_insert_left` function inserts a new node as the left child of a parent node.
+
+- If a left child already exists, it becomes the left child of the new node.
+- The old child's parent pointer is updated.
+- Returns the new node, or `NULL` on failure or if the parent is `NULL`.
