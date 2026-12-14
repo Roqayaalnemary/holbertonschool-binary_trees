@@ -34,3 +34,11 @@ The `binary_tree_insert_right` function inserts a new node as the right child of
 - If a right child already exists, it becomes the right child of the new node.
 - The old child's parent pointer is updated.
 - Returns the new node, or `NULL` on failure or if the parent is `NULL`.
+## Task 3: Delete
+
+The `binary_tree_delete` function deletes an entire binary tree.
+
+- Deletes the left subtree recursively.
+- Deletes the right subtree recursively.
+- Frees the current node after its children.
+- Does nothing if the tree pointer is `NULL`.
