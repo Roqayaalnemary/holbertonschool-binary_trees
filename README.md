@@ -42,3 +42,9 @@ The `binary_tree_delete` function deletes an entire binary tree.
 - Deletes the right subtree recursively.
 - Frees the current node after its children.
 - Does nothing if the tree pointer is `NULL`.
+## Task 4: Is Leaf
+
+The `binary_tree_is_leaf` function checks whether a node is a leaf.
+
+- Returns `1` if the node has no left or right child.
+- Returns `0` if the node is NULL or has at least one child.
