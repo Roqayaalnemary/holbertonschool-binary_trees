@@ -64,3 +64,12 @@ The `binary_tree_preorder` function traverses a binary tree in pre-order.
 - Traverses the left subtree.
 - Traverses the right subtree.
 - Does nothing if the tree or function pointer is NULL.
+
+## Task 7: In-order Traversal
+
+The `binary_tree_inorder` function traverses a binary tree in in-order.
+
+- Traverses the left subtree first.
+- Visits the current node.
+- Traverses the right subtree.
+- Does nothing if the tree or function pointer is NULL.
