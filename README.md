@@ -82,3 +82,9 @@ The `binary_tree_postorder` function traverses a binary tree in post-order.
 - Traverses the right subtree second.
 - Visits the current node last.
 - Does nothing if the tree or function pointer is NULL.
+
+## Task 9: Height
+
+The binary_tree_height function measures the height of a binary tree.
+- Returns 0 if the node is NULL or a leaf.
+- Otherwise, returns one plus the maximum height of its subtrees.
