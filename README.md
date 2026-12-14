@@ -55,3 +55,12 @@ The `binary_tree_is_root` function checks whether a node is a root.
 
 - Returns `1` if the node has no parent (`parent == NULL`).
 - Returns `0` if the node is NULL or has a parent.
+
+## Task 6: Pre-order Traversal
+
+The `binary_tree_preorder` function traverses a binary tree in pre-order.
+
+- Visits the current node first.
+- Traverses the left subtree.
+- Traverses the right subtree.
+- Does nothing if the tree or function pointer is NULL.
